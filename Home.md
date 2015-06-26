@@ -1,4 +1,3 @@
 Welcome to the components wiki!
-# Ax
-## B
-### D
+# Component List
+[contact-list]
